@@ -1,8 +1,6 @@
 module github.com/nabeo/mackerel-plugin-aws-direct-connect
 
-go 1.23.0
-
-toolchain go1.25.0
+go 1.25.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.16.5
@@ -11,7 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.18.4
 	github.com/aws/aws-sdk-go-v2/service/sts v1.16.7
 	github.com/mackerelio/go-mackerel-plugin v0.1.3
-	golang.org/x/text v0.3.8
+	golang.org/x/text v0.39.0
 )
 
 require (
